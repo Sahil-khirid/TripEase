@@ -87,7 +87,7 @@ public class BookingService {
 
         String text="Congragulations " +customer.getName()+ "has been succesfully booked";
         SimpleMailMessage simpleMailMessage=new SimpleMailMessage();
-        simpleMailMessage.setFrom("sahilkhirid.sits.comp@gmail.com");
+        simpleMailMessage.setFrom("write the email");
         simpleMailMessage.setTo(customer.getEmail());
         simpleMailMessage.setSubject("Cab Booked");
         simpleMailMessage.setText(text);
